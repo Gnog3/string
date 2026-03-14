@@ -1,0 +1,6 @@
+*.a
+*.o
+tests/test_report
+tests/test_s21_string_functions
+tests/test_s21_string_functions.c
+report
